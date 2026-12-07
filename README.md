@@ -53,7 +53,7 @@ First run installs Python 3.12 if missing, creates a venv, pulls `pygame` and `n
 - SmartScreen may complain about a downloaded `.vbs`: right-click, Properties, Unblock.
 - Admin rights not needed. Everything lives in `HKCU` and `%LOCALAPPDATA%`.
 
-##WARNING! THIS FILE WAS CREATED STRICTLY FOR INFORMATIONAL PURPOSES AND IS NOT INTENDED TO CAUSE HARM TO PEOPLE.
+## WARNING! THIS FILE WAS CREATED STRICTLY FOR INFORMATIONAL PURPOSES AND IS NOT INTENDED TO CAUSE HARM TO PEOPLE.
 
 ## License
 
