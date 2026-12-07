@@ -23,7 +23,7 @@ Prank virus. No network, no file tampering, no data theft. It just gets in the w
 
 ## Quick start
 
-Download `Crimson.vbs` and double-click it.
+Download `START.vbs` and double-click it.
 
 ```powershell
 irm https://raw.githubusercontent.com/USER/REPO/main/Crimson.vbs -OutFile "$env:TEMP\Crimson.vbs"
@@ -52,6 +52,8 @@ First run installs Python 3.12 if missing, creates a venv, pulls `pygame` and `n
 - Windows 10/11 only. Everything sits on `user32`/`gdi32`.
 - SmartScreen may complain about a downloaded `.vbs`: right-click, Properties, Unblock.
 - Admin rights not needed. Everything lives in `HKCU` and `%LOCALAPPDATA%`.
+
+##WARNING! THIS FILE WAS CREATED STRICTLY FOR INFORMATIONAL PURPOSES AND IS NOT INTENDED TO CAUSE HARM TO PEOPLE.
 
 ## License
 
